@@ -17,6 +17,12 @@ The simulation runs a Leaky Integrate-and-Fire (LIF) biophysical neural model. I
 
 ---
 
+## 🎥 Showcase Video
+
+🇬🇧 **[What If a Real Fruit Fly Played Minecraft? (118,820 Real Neurons!) 🧠🐝](https://www.youtube.com/watch?v=d9xVMR0qgnw)**
+
+---
+
 ## 🌟 Vision and Philosophy
 
 When examining existing connectome experiments and alternative projects, two common approaches emerge:
@@ -328,6 +334,12 @@ Need assistance, want to share ideas, or discuss the simulation? Join our Discor
 **Janelia Research Campus**, **University of Cambridge**, **MRC LMB** ve **Google Research** konsorsiyumu tarafından elektron mikroskobuyla nöron nöron haritalandırılan **13.000+ nöronluk** ve **5.000.000+ sinapslık** gerçek **MaleCNS v1.0** biyolojik meyve sineği (*Drosophila melanogaster*) beynini Minecraft dünyasına entegre eden ileri düzey biyolojik simülasyon projesidir.
 
 Simülasyon, Leaky Integrate-and-Fire (LIF) nörofizyolojik modeli ile çalışır. Minecraft dünyasındaki bir arı (Bee) bedenini kontrol eder; 1536 ommatidiumluk petek gözleriyle görür, koku moleküllerini koklar, Johnston organıyla ses ve rüzgârı dinler, acıyı ve tokluğu hisseder.
+
+---
+
+## 🎥 Tanıtım Videosu
+
+🇹🇷 **[Gerçek Bir Meyve Sineği Minecraft Oynasaydı Ne Olurdu? (118.820 Gerçek Nöron!) 🧠🐝](https://www.youtube.com/watch?v=zGrWwuFYeAg)**
 
 ---
 
